@@ -85,14 +85,4 @@
   <b>veriepic · 2026</b>
 </p>
 
-<details>
-<summary>signature / public key</summary>
-<br>
-
-<pre>veriepic 2026</pre>
-<pre>g8sx9JJ9ekl0uOsZEff+2akDQn3NQPDvl+iHazMagiZF2j3QJAyOY8I3ipZnHhpg8J/QI1Q3r6UnQkBnNYynBA==</pre>
-<pre>029e53846becb4460a10738e7d63a6e3e0bc56a2e001777b9297fd0e88f8ab5b10</pre>
-
-</details>
-
 </div>

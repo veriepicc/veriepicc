@@ -81,13 +81,8 @@
 </tr>
 </table>
 
-<a href="https://mempool.space/address/1KQNcyaX9HmqXSGYEBpGkrgavPe9wGFjn4">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg" width="42" height="42" alt="Bitcoin">
-</a>
-
 <p>
-  <b>veriepic · 2026</b><br>
-  <sub>1KQNcyaX9HmqXSGYEBpGkrgavPe9wGFjn4</sub>
+  <b>veriepic · 2026</b>
 </p>
 
 <details>
